@@ -1,0 +1,16 @@
+# Iteration 2 -- 3 conv blocks + BatchNorm + dropout. The first model with
+# enough capacity to learn the task. BatchNorm stabilises training and lets us
+# raise the learning rate.
+model: baseline_cnn
+epochs: 50
+lr: 0.001
+batch_size: 128
+weight_decay: 0.0001
+optimizer: adam
+augment: true
+dropout: 0.3
+label_smoothing: 0.0
+use_class_weights: false
+scheduler: cosine
+grad_clip: 5.0
+seed: 42

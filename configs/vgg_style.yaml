@@ -1,0 +1,15 @@
+# Iteration 3 -- deeper VGG-style stack (double/triple conv blocks). More
+# capacity; with augmentation + dropout + weight decay it should beat the
+# baseline. Without regularisation it overfits (see vgg_style_overfit.yaml).
+model: vgg_style
+epochs: 60
+lr: 0.001
+batch_size: 128
+weight_decay: 0.0005
+optimizer: adamw
+dropout: 0.4
+label_smoothing: 0.1
+use_class_weights: true   # helps the rare "Disgust" class
+scheduler: cosine
+grad_clip: 5.0
+seed: 42

@@ -1,0 +1,15 @@
+# Iteration 4 -- residual connections + global average pooling. Residuals make
+# the deeper network easier to optimise (healthier gradient flow). Expected to
+# be the strongest, best-generalising model.
+model: resnet_mini
+epochs: 70
+lr: 0.001
+batch_size: 128
+weight_decay: 0.0005
+optimizer: adamw
+dropout: 0.3
+label_smoothing: 0.1
+use_class_weights: true
+scheduler: cosine
+grad_clip: 5.0
+seed: 42

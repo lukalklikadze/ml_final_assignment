@@ -1,0 +1,29 @@
+# Data (never commit the FER2013 CSVs -- they are large and license-restricted)
+data/
+*.csv
+!example_submission.csv
+
+# Artifacts / checkpoints
+artifacts/
+*.pt
+*.pth
+submission*.csv
+
+# W&B
+wandb/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Kaggle credentials -- NEVER commit
+kaggle.json

@@ -1,0 +1,14 @@
+# Iteration 1 -- smallest possible CNN. Establishes a baseline and is expected
+# to UNDERFIT (low train AND val accuracy, small generalization gap).
+model: tiny_cnn
+epochs: 40
+lr: 0.001
+batch_size: 128
+weight_decay: 0.0001
+optimizer: adam
+augment: false       # no augmentation yet -- keep iteration 1 simple
+label_smoothing: 0.0
+use_class_weights: false
+scheduler: cosine
+grad_clip: 5.0
+seed: 42

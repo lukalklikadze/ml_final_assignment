@@ -1,0 +1,16 @@
+# Control experiment -- a huge fully-connected net, NO augmentation, NO dropout,
+# NO weight decay. Deliberately engineered to OVERFIT: train accuracy will climb
+# toward 100% while val accuracy stalls/drops and the generalization gap blows
+# up. Used in the README analysis to contrast with the regularised models.
+model: overfit_mlp
+epochs: 60
+lr: 0.001
+batch_size: 128
+weight_decay: 0.0
+optimizer: adam
+augment: false
+label_smoothing: 0.0
+use_class_weights: false
+scheduler: none
+grad_clip: 5.0
+seed: 42
